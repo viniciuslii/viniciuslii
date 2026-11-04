@@ -1,5 +1,7 @@
-## Vinicius de Lima 👋
+## Vinicius de Lima 👋  
 
+[LinkedIN](https://www.linkedin.com/in/jo%C3%A3o-vin%C3%ADcius-de-lima-vidal-805577318/) 
+ 
 <!--
 **viniciuslii/viniciuslii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
