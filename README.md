@@ -1,4 +1,4 @@
-## Hi there 👋
+## Vinicius de Lima 👋
 
 <!--
 **viniciuslii/viniciuslii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+### Formação  
+---
+### Experiência Profissinal  
+Estágio no SERPRO com atuação em OutSystem e Engenharia de Dados.
