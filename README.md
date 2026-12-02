@@ -6,7 +6,7 @@
 ### Formação  
 ---
 ### Experiência Profissinal  
-Estágio no SERPRO com atuação em OutSystem e Engenharia de Dados.
+Estágio no SERPRO com atuação em OutSystem (O11) e Engenharia de Dados.
 ---
 ### Atividades  
 Projeto InfraData Gestão: Funcionalidades de manter Servidores de Backup.  
